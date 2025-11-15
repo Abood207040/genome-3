@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "282248486695",
+    "project_id": "genora-18bac",
+    "storage_bucket": "genora-18bac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282248486695:android:0eba9a523a8377b1a31302",
+        "android_client_info": {
+          "package_name": "com.example.genome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxdV2wT8L0Lf_Oo4n-Qsvb67sTTEU8yRQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
